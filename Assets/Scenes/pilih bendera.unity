@@ -2405,7 +2405,7 @@ MonoBehaviour:
   teksSkor: {fileID: 632936728}
   panelHasil: {fileID: 1782150988}
   teksHasil: {fileID: 2091876774}
-  durasiGame: 60
+  durasiGame: 180
 --- !u!4 &1169669990
 Transform:
   m_ObjectHideFlags: 0
@@ -4012,7 +4012,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1755251076}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -4865,7 +4865,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 37.66393, y: 0}
+  m_AnchoredPosition: {x: 30.385057, y: 0}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2091876773
@@ -4896,7 +4896,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 60
+  m_text: 180
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -5202,9 +5202,9 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 203773774}
-  - {fileID: 1755251078}
   - {fileID: 284709792}
   - {fileID: 1855732433}
   - {fileID: 1169669990}
   - {fileID: 592572224}
   - {fileID: 521872956}
+  - {fileID: 1755251078}
